@@ -1,6 +1,6 @@
 ## (CVPR2024) Scaling Up to Excellence: Practicing Model Scaling for Photo-Realistic Image Restoration In the Wild
 
-> [[Paper](https://arxiv.org/abs/2401.13627)] &emsp; [[Project Page](http://supir.xpixel.group/)] &emsp; [[Online App]](https://supir.suppixel.ai/home) <br>
+> [[Paper](https://arxiv.org/abs/2401.13627)] &emsp; [[Project Page](https://supir.xpixel.group/)] &emsp; **[Try SUPIR online ↗](https://supir.suppixel.ai/workbench?engine=SUPIR&utm_source=github&utm_medium=referral&utm_campaign=supir&utm_content=readme_header)** <br>
 > Fanghua, Yu, [Jinjin Gu](https://www.jasongt.com/), Zheyuan Li, Jinfan Hu, Xiangtao Kong, [Xintao Wang](https://xinntao.github.io/), [Jingwen He](https://scholar.google.com.hk/citations?user=GUxrycUAAAAJ), [Yu Qiao](https://scholar.google.com.hk/citations?user=gFtI-8QAAAAJ), [Chao Dong](https://scholar.google.com.hk/citations?user=OSDCB0UAAAAJ) <br>
 > Shenzhen Institute of Advanced Technology; Shanghai AI Laboratory; University of Sydney; The Hong Kong Polytechnic University; ARC Lab, Tencent PCG; The Chinese University of Hong Kong <br>
 
@@ -10,7 +10,9 @@
 </p>
 
 ---
-#### 🚀 We're thrilled to announce the official launch of SupPixel AI! Experience the next level of image processing and upscaling with our cutting-edge AI technology based on SUPIR. Explore now at [suppixel.ai](https://supir.suppixel.ai/home).
+**[Restore a photo with SUPIR on SupPixel AI](https://supir.suppixel.ai/workbench?engine=SUPIR&utm_source=github&utm_medium=referral&utm_campaign=supir&utm_content=readme_intro)**
+
+Upload a photo and choose an output size in your browser. No local GPU or installation is needed. Processing requires a SupPixel account and credits.
 
 ---
 ## 🔧 Dependencies and Installation
@@ -144,10 +146,14 @@ CUDA_VISIBLE_DEVICES=0,1 python gradio_demo.py --ip 0.0.0.0 --port 6688 --use_im
 
 ### Online App
 
-We've just launched [SupPixel AI](https://supir.suppixel.ai/home), an easy-to-use tool designed to help with high-quality image processing and upscaling. It builds on SUPIR. Whether you’re into photography, digital art, or just love playing around with image enhancement, we’d love for you to check it out.~
+1. [Open the SupPixel workbench](https://supir.suppixel.ai/workbench?engine=SUPIR&utm_source=github&utm_medium=referral&utm_campaign=supir&utm_content=readme_guide) with **SUPIR** selected.
+2. Upload your photo. Choose **1×** to keep the original dimensions or **2×** to upscale.
+3. Select **Create** to process the image.
 
 <p align="center">
-  <img src="assets/APP.png">
+  <a href="https://supir.suppixel.ai/workbench?engine=SUPIR&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=supir&amp;utm_content=readme_screenshot">
+    <img src="assets/APP.png" alt="Open SUPIR in the SupPixel AI workbench">
+  </a>
 </p>
 
 
